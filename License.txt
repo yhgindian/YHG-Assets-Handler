@@ -1,0 +1,299 @@
+﻿YHG ASSETS HANDLER
+Copyright (c) 2026 YHGIndian (Naveen Ojha). All rights reserved.
+
+==============================================================================
+LICENSE AGREEMENT
+==============================================================================
+
+1. WHAT THIS SOFTWARE IS
+YHG Assets Handler is a tool that handles Unity assets files and bundle files.
+It is not an official Unity product and is not affiliated with, endorsed by or
+sponsored by Unity Technologies. "Unity" is a trademark of Unity Technologies
+and is used here only to describe the file formats this tool works with.
+
+2. LICENSE
+YHGIndian grants you a non-exclusive, non-transferable licence to install and
+use YHG Assets Handler (the "Software"). The source code of the Software is
+private and is not licensed to you. The Software is licensed, not sold. All
+rights not expressly granted are reserved.
+
+3. RESTRICTIONS
+You may not:
+- modify, adapt, translate or create derivative works of the Software;
+- decompile, disassemble or reverse engineer the Software, except to the
+extent that applicable law allows this despite this restriction;
+- remove or alter any copyright, trademark or licence notice in the Software;
+- sell, rent, lease or sublicense the Software.
+
+4. YOUR FILES
+The Software edits files that may belong to other people or companies. You are
+responsible for having the right to open and change them, for keeping backups,
+and for following the terms of any game or application whose files you work
+with. YHGIndian is not responsible for damaged or unusable files.
+
+5. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+YHGINDIAN BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. THIRD-PARTY COMPONENTS
+The Software contains third-party components. They are credited below and
+remain under their own licences. Those licences apply to those components only
+and do not change the terms above for the Software itself.
+
+7. TERMINATION
+Your licence ends automatically if you break these terms. You must then stop
+using the Software and delete all copies.
+
+8. CONTACT
+yhgindian@gmail.com
+
+==============================================================================
+CREDITS - THIRD-PARTY COMPONENTS
+==============================================================================
+
+AssetsTools.NET (+ MonoCecil, Texture)
+    Reading and writing Unity assets files and bundles
+    nesrak1
+    License: MIT
+    https://github.com/nesrak1/AssetsTools.NET
+
+AssetRipper.TextureDecoder
+    Texture format decoding
+    Copyright (c) 2022 - 2023 ds5678
+    License: MIT
+    https://github.com/AssetRipper/TextureDecoder
+
+Mono.Cecil
+    Reading .NET assemblies (script type information)
+    Jb Evain
+    License: MIT
+    https://github.com/jbevain/cecil
+
+AssimpNet
+    3D model import (glTF, PLY, STL)
+    Copyright (c) 2012-2020 Nicholas Woodfield
+    License: MIT
+    https://bitbucket.org/Starnick/assimpnet
+
+Open Asset Import Library (Assimp)
+    Native model importer used through AssimpNet
+    Copyright (c) 2006-2018 Assimp Development Team
+    License: BSD 3-Clause
+    https://github.com/assimp/assimp
+
+Fmod5Sharp
+    Decoding FMOD 5 sound banks (AudioClip export). Managed code only;
+    contains no FMOD engine.
+    Sam Byass (Samboy063)
+    License: MIT
+    https://github.com/SamboyCoding/Fmod5Sharp
+
+NAudio.Core
+    WAV writing (used by Fmod5Sharp)
+    Copyright (c) Mark Heath 2023
+    License: MIT
+    https://github.com/naudio/NAudio
+
+OggVorbisEncoder
+    Ogg Vorbis writing (used by Fmod5Sharp)
+    Steve Lillis
+    License: MIT
+    https://github.com/SteveLillis/.NET-Ogg-Vorbis-Encoder
+
+IndexRange
+    Index and Range support (used by Fmod5Sharp)
+    Copyright 2019-2025 Bradley Grainger
+    License: MIT
+    https://github.com/bgrainger/IndexRange
+
+NLayer
+    MP3 decoding (audio import)
+    Copyright (c) Mark Heath 2026; Mark Heath, Andrew Ward
+    License: MIT
+    https://github.com/naudio/NLayer
+
+NVorbis
+    Ogg Vorbis decoding (audio import)
+    Copyright (c) Andrew Ward 2021
+    License: MIT
+    https://github.com/NVorbis/NVorbis
+
+StbImageSharp, StbImageWriteSharp
+    Image reading and writing
+    StbSharp team
+    License: Unlicense / MIT (public domain)
+    https://github.com/StbSharp/StbImageSharp
+
+Newtonsoft.Json
+    JSON
+    Copyright (c) James Newton-King 2008
+    License: MIT
+    https://www.newtonsoft.com/json
+
+CommunityToolkit.Mvvm
+    MVVM helpers
+    Copyright (c) .NET Foundation and Contributors
+    License: MIT
+    https://github.com/CommunityToolkit/dotnet
+
+SkiaSharp (Skia)
+    2D rendering of the user interface
+    Copyright (c) 2015-2016 Xamarin, Inc.; (c) 2017-2018 Microsoft
+    Corporation. Skia: Google Inc.
+    License: MIT (Skia: BSD 3-Clause)
+    https://github.com/mono/SkiaSharp
+
+YHG.FastBF
+    Fast binary file helpers
+    Naveen Ojha / YHGIndian
+    License: MIT
+    https://github.com/yhgindian/YHG.FastBF
+
+Sutrayan UI
+    User interface framework
+    YHGIndian
+    License: Proprietary (private source)
+
+Autodesk FBX SDK 2020
+    FBX, OBJ and DAE import / export (statically linked)
+    Copyright 2019 Autodesk, Inc.
+    License: Autodesk FBX SDK License (notice below)
+
+PVRTexLib 5.0
+    Texture compression
+    Copyright (c) Imagination Technologies Limited
+    License: PowerVR SDK / Tools license
+    https://developer.imaginationtech.com/pvrtextool/
+
+crunch / crnlib
+    Crunch (CRN) texture compression
+    Copyright (c) 2010-2016 Richard Geldreich, Jr. and Binomial LLC
+    License: zlib
+    https://github.com/BinomialLLC/crunch
+
+ISPC Texture Compressor
+    Fast block texture compression
+    Copyright (c) 2016-2019, Intel Corporation
+    License: MIT
+    https://github.com/GameTechDev/ISPCTextureCompressor
+
+bcdec
+    Block-compressed (BCn) texture decoding
+    Sergii "iOrange" Kudlai
+    License: MIT or Unlicense
+    https://github.com/iOrange/bcdec
+
+==============================================================================
+REQUIRED NOTICES
+==============================================================================
+
+Autodesk FBX SDK
+This software contains Autodesk® FBX® code developed by Autodesk, Inc.
+Copyright 2019 Autodesk, Inc. All rights, reserved. Such code is provided “as
+is” and Autodesk, Inc. disclaims any and all warranties, whether express or
+implied, including without limitation the implied warranties of
+merchantability, fitness for a particular purpose or non-infringement of third
+party rights. In no event shall Autodesk, Inc. be liable for any direct,
+indirect, incidental, special, exemplary, or consequential damages (including,
+but not limited to, procurement of substitute goods or services; loss of use,
+data, or profits; or business interruption) however caused and on any theory
+of liability, whether in contract, strict liability, or tort (including
+negligence or otherwise) arising in any way out of such code.
+
+PowerVR / Imagination Technologies
+This product includes components of the PowerVR Tools Software from
+Imagination Technologies Limited.
+
+==============================================================================
+LICENSE TEXTS
+==============================================================================
+
+--- MIT License (applies to every component above marked MIT, with the copyright
+    holders named in the credits) ---
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--- BSD 3-Clause License (Open Asset Import Library) ---
+
+Open Asset Import Library (Assimp)
+
+Copyright (c) 2006-2018, Assimp Development Team
+All rights reserved.
+
+Redistribution and use of this software in source and binary forms,
+with or without modification, are permitted provided that the
+following conditions are met:
+
+* Redistributions of source code must retain the above
+  copyright notice, this list of conditions and the
+  following disclaimer.
+
+* Redistributions in binary form must reproduce the above
+  copyright notice, this list of conditions and the
+  following disclaimer in the documentation and/or other
+  materials provided with the distribution.
+
+* Neither the name of the ASSIMP team, nor the names of its
+  contributors may be used to endorse or promote products
+  derived from this software without specific prior
+  written permission of the ASSIMP Development Team.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- zlib License (crunch / crnlib) ---
+
+crnlib uses the zlib license.
+Copyright (c) 2010-2016 Richard Geldreich, Jr. and Binomial LLC
+
+This software is provided 'as-is', without any express or implied
+warranty.  In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+claim that you wrote the original software. If you use this software
+in a product, an acknowledgment in the product documentation would be
+appreciated but is not required.
+
+2. Altered source versions must be plainly marked as such, and must not be
+misrepresented as being the original software.
+
+3. This notice may not be removed or altered from any source distribution.
+
+--- Unlicense / public domain ---
+StbImageSharp / StbImageWriteSharp (stb) and bcdec may also be used under the
+Unlicense (public domain dedication, https://unlicense.org).
+
